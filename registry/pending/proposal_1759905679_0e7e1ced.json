@@ -1,0 +1,23 @@
+{
+  "proposal": {
+    "id": "0e7e1ced-0dd6-4657-a2aa-5fae73c8c3e6",
+    "created_at": 1759905679.8129513,
+    "type": "threshold_adjust",
+    "diff": {
+      "old_threshold": 0.5,
+      "new_threshold": 0.45
+    },
+    "rationale": "Adjust threshold by -0.05 (current=0.50, target=0.60, improvement=-0.05)",
+    "artifact_refs": [],
+    "expected_improvement": -0.04999999999999999
+  },
+  "sandbox": {
+    "pass": true,
+    "metrics": {
+      "success_rate": 0.85
+    }
+  },
+  "timestamp": 1759905679.834193,
+  "id": "0e7e1ced-0dd6-4657-a2aa-5fae73c8c3e6",
+  "status": "pending_human"
+}

@@ -1,0 +1,15 @@
+# requirements.txt
+torch>=2.0.0
+numpy
+scikit-learn
+streamlit
+pyyaml
+boto3
+gitpython
+requests
+pytest
+black
+flake8
+python-dotenv
+
+# This file tells Python what extra tools to install.

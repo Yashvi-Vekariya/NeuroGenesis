@@ -1,0 +1,13 @@
+venv/
+.venv/
+__pycache__/
+*.pyc
+logs/
+models/
+.env
+.env.*
+*.pth
+*.pt
+.DS_Store
+
+#Tells git which files to ignore so the repo stays clean.
